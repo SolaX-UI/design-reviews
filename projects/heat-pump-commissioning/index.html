@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>热泵首次安装登记 · 设计评审</title>
+<style>
+
+*{box-sizing:border-box}body{margin:0;background:#f6f6f4;color:#202224;font:15px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}header{height:80px;padding:0 4%;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #eeefec}header strong{font-size:20px}header span{font-size:12px;color:#979a9a;margin-left:14px}header nav{display:flex;gap:8px}a{text-decoration:none;color:inherit}header a{border:1px solid #e8e9e5;border-radius:8px;padding:11px 14px;background:#fff;font-size:13px}.layout{max-width:1560px;margin:auto;display:grid;grid-template-columns:180px minmax(380px,1fr) 300px;gap:24px;padding:40px 4% 32px}.eyebrow{font-size:12px;color:#939994;margin:0 0 14px}.title{font-size:16px;font-weight:650;margin:0 0 22px}.path{display:flex;flex-direction:column;position:relative;gap:4px}.path:before{position:absolute;content:"";left:12px;top:19px;bottom:22px;width:1px;background:#dddeda}.path button{background:transparent;border:0;text-align:left;padding:14px 8px 14px 0;color:#8e9493;font:inherit;cursor:pointer;z-index:1}.path b{display:inline-grid;place-items:center;width:25px;height:25px;margin-right:12px;border:1px solid #dddeda;border-radius:50%;font-size:11px;color:#a3aaa7;background:#f6f6f4}.path button.active{color:#202224;font-weight:650}.path button.active b{background:#202224;color:#fff;border-color:#202224}.stage{display:flex;align-items:center;flex-direction:column}.phone{width:399px;height:min(850px,calc(100vh - 176px));min-height:650px;background:#17191b;border:7px solid #222426;border-radius:50px;padding:5px;box-shadow:0 18px 55px #31363224;position:relative}.phone:before{content:"";position:absolute;z-index:3;width:104px;height:24px;top:13px;left:50%;transform:translateX(-50%);border-radius:20px;background:#17191b;pointer-events:none}.viewport{width:100%;height:100%;border-radius:38px;overflow:hidden;background:#f6f8fa;position:relative}.viewport iframe{border:0;width:100%;height:100%;background:white}.role{display:flex;gap:6px;background:#ebece8;padding:4px;border-radius:9px;margin-top:20px}.role button{border:0;background:transparent;border-radius:6px;padding:10px 22px;cursor:pointer;color:#727976}.role button.active{background:white;color:#222;font-weight:650;box-shadow:0 1px 4px #0001}.aside{padding-top:2px}.aside h2{font-size:16px;margin:0 0 10px}.aside p{font-size:13px;line-height:1.75;color:#7b827f}.states{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 26px}.states button{background:#fff;border:1px solid #e5e7e1;border-radius:8px;padding:8px 10px;font-size:12px;color:#59615c;cursor:pointer}.states button.active{background:#222522;color:#fff;border-color:#222522}.states select{width:100%;background:#fff;border:1px solid #e5e7e1;border-radius:8px;padding:10px;color:#303631;font:inherit;font-size:13px}.path button{display:flex;align-items:flex-start}.path b{flex-shrink:0}.note{background:#fff;border:1px solid #eceee9;border-radius:12px;padding:20px}.note p{margin-bottom:0;white-space:pre-line}.chip{display:inline-block;background:#f5dd73;color:#352f1c;padding:5px 8px;border-radius:4px;font-size:11px;margin-bottom:14px}.back{margin-top:20px;background:none;border:0;color:#777;cursor:pointer}.footer{text-align:center;color:#a2a7a2;font-size:12px;padding:20px;line-height:1.7}@media(max-width:900px){.layout{grid-template-columns:160px 1fr;gap:24px}.aside{grid-column:1/-1;max-width:620px;margin:auto}.phone{height:750px}}@media(max-width:650px){header{height:auto;padding:18px;align-items:start;gap:16px;flex-direction:column}header nav{flex-wrap:wrap}.layout{display:flex;flex-direction:column;padding:24px 16px}.path{flex-direction:row;overflow:auto}.path:before{display:none}.path button{white-space:nowrap}.stage{width:100%}.phone{width:min(397px,100%);height:740px;min-height:0}.aside{width:100%}}
+
+.stage.wide { min-width: 0; }
+.stage.wide .phone { width: 100%; border-radius: 18px; }
+.stage.wide .phone::before { display: none; }
+.stage.wide .viewport { border-radius: 8px; }
+.resource-pending { border: 1px dashed #d8dcd5; border-radius: 8px; padding: 11px 14px; color: #66706a; font-size: 13px; }
+@media (max-width: 650px) {
+  .phone { height: min(740px, 78svh); }
+}
+
+.path button span { line-height: 25px; }
+.path button { color: #606965; }
+.path button:not(.active) b { color: #606965; }
+.eyebrow, header span { color: #66706b; }
+.aside p { font-size: 14px; color: #545e59; }
+.states button { font-size: 13px; }
+.path button.branch { margin-top: 10px; }
+#description { min-height: 2.5em; }
+
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus { outline: none; }
+.keyboard-nav :is(button, a):focus-visible { outline: 2px solid #525957; outline-offset: 3px; }
+.stage { min-width: 0; }
+.phone { max-width: 100%; }
+@media (min-width: 651px) and (max-width: 789px) {
+  .layout { grid-template-columns: minmax(140px, 180px) minmax(0, 1fr); }
+  .aside { grid-column: 2; width: min(100%, 620px); margin: 0 auto; }
+  .phone { width: min(397px, 100%); height: min(850px, calc(100svh - 176px)); min-height: 600px; }
+}
+@media (min-width: 790px) and (max-width: 960px) {
+  .layout {
+    grid-template-columns: 110px minmax(0, 1fr) 220px;
+    gap: 16px;
+    padding: 28px 3% 24px;
+  }
+  .aside { grid-column: auto; width: 100%; margin: 0; }
+  .layout > aside:first-child .title { font-size: 14px; text-wrap: balance; }
+  .path button { font-size: 14px; padding-right: 0; }
+  .path button.branch { font-size: 13px; }
+  .path b { margin-right: 8px; }
+  .aside .note { padding: 15px; }
+  .phone { width: 399px; height: min(850px, calc(100svh - 132px)); min-height: 575px; }
+}
+@media (max-width: 650px) {
+  header span { display: inline-block; }
+  .layout { padding-top: 20px; }
+  .path { scrollbar-width: none; }
+  .phone { height: clamp(430px, calc(100svh - 300px), 700px); min-height: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div><strong id="project-title"></strong><span id="review-date"></span></div>
+  <nav id="resources" aria-label="项目资料"></nav>
+</header>
+<main class="layout">
+  <aside>
+    <p class="eyebrow">体验路径 / FLOW</p>
+    <p class="title" id="flow-title"></p>
+    <nav class="path" id="path" aria-label="体验路径"></nav>
+  </aside>
+  <section class="stage" id="stage" aria-label="产品预览">
+    <div class="phone"><div class="viewport"><iframe id="preview" title="热泵首次安装登记交互预览"></iframe></div></div>
+  </section>
+  <aside class="aside">
+    <p class="eyebrow">当前页面 / PAGE</p>
+    <h2 id="page-title"></h2>
+    <p id="description"></p>
+    <div class="states" id="states" aria-label="页面状态"></div>
+    <section class="note"><span class="chip">交互说明</span><h2>页面行为与设计思路</h2><p id="interaction"></p></section>
+    <section class="note" style="margin-top:16px"><span class="chip">项目说明</span><p id="summary"></p></section>
+  </aside>
+</main>
+<script src="./review.js?v=7" defer></script>
+</body>
+</html>
